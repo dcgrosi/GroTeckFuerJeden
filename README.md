@@ -4,14 +4,14 @@
 
 Von Dennis C. Großer · GroTeck
 
-## Register
+## Inhalt
 
-| Baustein | Inhalt |
+| Datei | Was drin ist |
 |---|---|
-| Modulprinzip | Jeder Betrieb als eigenes Modul mit Eingang/Ausgang |
-| Preismodell | Festpreise, Pakete für Hausverwaltungen |
-| Qualitätsstandard | Gegenprüfung, dokumentierte Abläufe |
-| Expansion | Regionale Lizenzen, „KiezWerk Mobil" als E-Bike-Variante |
+| [KONZEPT.md](KONZEPT.md) | Aufbau, Bausteine, was Franchisenehmer bekommt |
+| [PREISMODELL.md](PREISMODELL.md) | Festpreise, Pakete, KiBi-Preise, Franchisegebühr |
+| [CHECKLISTE.md](CHECKLISTE.md) | 4 Phasen zur eigenen Filiale |
+| [MUSTER/](MUSTER/) | Arbeitsauftrag + AGB-Kurzfassung als Vorlage |
 
 ## Verwandte Projekte
 - [GroTeck](https://github.com/dcgrosi/GroTeck) – Musterbetrieb Iserlohn
