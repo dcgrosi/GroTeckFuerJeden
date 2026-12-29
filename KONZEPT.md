@@ -11,7 +11,7 @@ GroTeck ist ein **modularer Handwerksbetrieb** – kein klassisches Franchise mi
 | Baustein | Was du bekommst |
 |---|---|
 | **Marke & Auftritt** | GroTeck-Name, Logo, Website-Vorlage, YouTube/Instagram-Vorlagen |
-| **Preismodell** | Festpreise (siehe PREISMODELL.md), keine stundenbasierte Abrechnung |
+| **Preismodell** | [Festpreise und Monatspauschalen](PREISMODELL.md), Abrechnung nach Zeit bei Sonderfällen mit unklarem Aufwand |
 | **Modulsystem** | Jeder Auftrag als Modul: Eingang → Verarbeitung → Ausgang → Quittung |
 | **Qualität** | Gegenprüfung, dokumentierte Abläufe, Prüfstand |
 | **Software (KiBi)** | Wissensmanagement, Angebots-App, Automatisierung (149 € Grundmodul) |
