@@ -1,6 +1,6 @@
 # GroTeck für jeden
 
-Der [GroTeck Hausmeisterservice](https://groteck.de/) ist betrieblicher Ursprung und Auftraggeber der eigenen GroTeck-Projekte. Die Entwicklung von Bürosoftware und ihre Erprobung im Betrieb gehören zusammen.
+Der am **01.09.2026** gegründete [GroTeck Hausmeisterservice](https://groteck.de/) ist betrieblicher Ursprung und Auftraggeber der eigenen GroTeck-Projekte. Die Entwicklung von Bürosoftware und ihre Erprobung im Betrieb gehören zusammen.
 
 **Mikro-Franchise in Entwicklung.** Wir untersuchen, welche Arbeitsabläufe des Hausmeisterservice auf andere Betriebe übertragbar sind. Das Projekt bietet derzeit keine Franchise-Verträge an.
 
