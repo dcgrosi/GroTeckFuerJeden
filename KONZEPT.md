@@ -1,14 +1,14 @@
 # GroTeck für jeden – Mikro-Franchise-Konzept
 
-Stand: 28.12.2026 · Dennis C. Großer · GroTeck
+Stand: 29.12.2026 · Dennis C. Großer · GroTeck
 
 ## Die Idee
 
-GroTeck ist ein **modularer Handwerksbetrieb** – kein klassisches Franchise mit Lizenzgebühren, sondern ein **Mikro-Franchise**: Du bekommst das komplette System (Preise, Abläufe, Qualitätsstandard, Software) und baust deinen eigenen Betrieb in deiner Region auf.
+Der [GroTeck Hausmeisterservice](https://groteck.de/) ist betrieblicher Ursprung und Auftraggeber der eigenen GroTeck-Projekte. Der Betrieb dient als Modell für ein mögliches Mikro-Franchise. Wir prüfen, wie andere Betriebe Preise, Vorlagen und Arbeitsabläufe übernehmen könnten. Die beschriebenen Bausteine sind Planungsannahmen.
 
 ## Bausteine
 
-| Baustein | Was du bekommst |
+| Baustein | Geplanter Umfang |
 |---|---|
 | **Marke & Auftritt** | GroTeck-Name, Logo, Website-Vorlage, YouTube/Instagram-Vorlagen |
 | **Preismodell** | [Festpreise und Monatspauschalen](PREISMODELL.md), Abrechnung nach Zeit bei Sonderfällen mit unklarem Aufwand |
@@ -24,7 +24,7 @@ GroTeck ist ein **modularer Handwerksbetrieb** – kein klassisches Franchise mi
 - Lokale Kundenakquise
 - Startkapital für Werkzeug, Fahrzeug, Marketing
 
-## Was GroTeck liefert
+## Was GroTeck bereitstellen könnte
 
 - System, Vorlagen, Schulung (remote)
 - Software-Zugang (KiBi)
@@ -33,4 +33,4 @@ GroTeck ist ein **modularer Handwerksbetrieb** – kein klassisches Franchise mi
 
 ## Regel ⑤
 
-Originale bleiben unberührt. Jede Filiale dokumentiert ihren eigenen Bestand datiert – nichts wird automatisch überschrieben.
+Originale bleiben unberührt. Im Modell dokumentiert jeder Betrieb ihren eigenen Bestand datiert – nichts wird automatisch überschrieben.
