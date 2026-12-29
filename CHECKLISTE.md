@@ -1,17 +1,19 @@
-# Checkliste: Eigene GroTeck-Filiale starten
+# Planspiel für einen möglichen Partnerbetrieb
 
-Stand: 28.12.2026
+Diese Checkliste dient der Erprobung. Die genannten Zugänge und Gebühren sind Planungswerte.
+
+Stand: 29.12.2026
 
 ## Phase 1: Vorbereitung (Woche 1–2)
 - [ ] Gewerbe anmelden (Handwerk je nach Leistung)
 - [ ] Region festlegen (10–15 km Umkreis um deinen Standort)
 - [ ] Startkapital klären (Werkzeug, Fahrzeug, Marketing: ca. 5.000–10.000 €)
-- [ ] GroTeck-Systemzugang beantragen (499 € einmalig)
+- [ ] Kostenannahme für einen möglichen Systemzugang prüfen (499 € einmalig)
 
 ## Phase 2: System übernehmen (Woche 3–4)
 - [ ] Preismodell übernehmen (PREISMODELL.md)
 - [ ] Modulvorlagen einrichten (Eingang/Verarbeitung/Ausgang)
-- [ ] KiBi-Grundmodul buchen (149 €/Monat)
+- [ ] Bedarf und Kostenannahme für das KiBi-Grundmodul prüfen (149 €/Monat)
 - [ ] Website + Social-Media-Auftritt mit Vorlagen aufsetzen
 
 ## Phase 3: Erster Kunde (Woche 5–8)
