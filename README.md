@@ -8,6 +8,9 @@ Von Dennis C. Großer · GroTeck
 
 Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
 
+![GroTeck – GroTeck für jeden](GroTeck-Vorschau.png)
+
+
 [Öffentliche Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md)
 
 ## Inhalt
