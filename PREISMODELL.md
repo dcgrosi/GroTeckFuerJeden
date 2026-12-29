@@ -40,7 +40,9 @@ Die folgenden Angaben gehören zum gesonderten Konzeptstand vom 28.12.2026. Sie 
 | Angebots-App | inklusive Grundmodul |
 | Automatisierung (Workflows) | auf Anfrage |
 
-## Franchisegebühr (Mikro-Franchise)
+## Modellrechnung für ein mögliches Mikro-Franchise
+
+Die folgenden Beträge sind Planungswerte. Es besteht kein Buchungsangebot.
 
 | Position | Modell |
 |---|---|
