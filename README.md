@@ -1,6 +1,8 @@
 # GroTeck für jeden
 
-**Mikro-Franchise-Konzept**: GroTeck Hausmeisterservice als modularer Musterbetrieb – übertragbar auf andere Branchen und Regionen.
+**Mikro-Franchise-Konzept**: Der GroTeck-Hausmeisterservice ist der Musterbetrieb und Ausgangspunkt. Seine modularen Abläufe und Erfahrungen werden auf andere Branchen und Regionen übertragen.
+
+**Herkunft:** Dieses Projekt ist eine Weiterentwicklung aus dem GroTeck-Hausmeisterservice, kein davon unabhängiger Geschäftsansatz.
 
 Von Dennis C. Großer · GroTeck
 
