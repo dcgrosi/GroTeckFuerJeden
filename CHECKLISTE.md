@@ -21,7 +21,7 @@ Stand: 28.12.2026
 - [ ] Kundenfeedback einholen
 
 ## Phase 4: Skalieren
-- [ ] Hausverwaltungen ansprechen (Pakete 149–349 €/Monat)
+- [ ] Hausverwaltungen ansprechen ([Basis 149 €, Komfort 229 €, Komplett 319 € pro Monat](PREISMODELL.md))
 - [ ] KiBi-Automatisierung für wiederkehrende Aufträge
 - [ ] „KiezWerk Mobil" als E-Bike-Service in der Region prüfen
 - [ ] Weitere Mitarbeiter nach Modulprinzip schulen
