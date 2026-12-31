@@ -1,31 +1,23 @@
+31.12.2026	GroTeck für jeden	Navi (KI-Unterstützung)	GroTeck	GroTeckFuerJeden
+
 # GroTeck für jeden
 
-Der am **01.09.2026** gegründete [GroTeck Hausmeisterservice](https://groteck.de/) ist betrieblicher Ursprung und Auftraggeber der eigenen GroTeck-Projekte. Die Entwicklung von Bürosoftware und ihre Erprobung im Betrieb gehören zusammen.
+![GroTeck – GroTeckFuerJeden](GroTeck-Vorschau.png)
 
-**Mikro-Franchise in Entwicklung.** Wir untersuchen, welche Arbeitsabläufe des Hausmeisterservice auf andere Betriebe übertragbar sind. Das Projekt bietet derzeit keine Franchise-Verträge an.
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
 
-Von Dennis C. Großer · GroTeck
+Mikro-Franchise in Entwicklung: Übertragbarkeit der Arbeitsabläufe des Hausmeisterservice auf andere Betriebe.
 
-Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+**Sichtbarkeit:** öffentlich · **Prüfstatus:** Konzept und Muster, derzeit keine Franchise-Verträge; Preise und Bedingungen sind nicht automatisch verbindliche Angebote.
 
-![GroTeck – GroTeck für jeden](GroTeck-Vorschau.png)
+## Einstieg
 
+[Konzept](KONZEPT.md) · [Preismodell](PREISMODELL.md) · [Checkliste](CHECKLISTE.md) · [Muster](MUSTER/).
 
-[Öffentliche Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md)
+**Herkunft und Rechte:** [Forschungs-ID](FORSCHUNGS-ID.md) · [Urheberschaft](URHEBERSCHAFT.md) · [Lizenz](LICENSE).
 
-## Inhalt
+**Rückweg:** [Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [README-Mustervorlage](https://github.com/dcgrosi/GroTeckMathe/blob/main/Projekte/README-Vorlage.md) · [Originalfassung vor Kürzung](https://github.com/dcgrosi/GroTeckFuerJeden/blob/f4dc379cb27a5dfd3510379b15bf8d0bd943fbaf/README.md).
 
-| Datei | Was drin ist |
-|---|---|
-| [KONZEPT.md](KONZEPT.md) | Aufbau, Bausteine, geplante Leistungen |
-| [PREISMODELL.md](PREISMODELL.md) | Festpreise, Pakete, KiBi-Preise, Franchisegebühr |
-| [CHECKLISTE.md](CHECKLISTE.md) | Vier Phasen als Planspiel |
-| [MUSTER/](MUSTER/) | Arbeitsauftrag + AGB-Kurzfassung als Vorlage |
+Die Originaldokumentation bleibt erreichbar. Dieser Zettel ist eine Navigationsansicht, keine neue Fachabnahme, Berechtigungsänderung oder Produktivfreigabe.
 
-## Vom Betrieb zur Forschung
-
-[Pakete des Hausmeisterservice](https://groteck.de/#objektbetreuung) · [Anwendungsbeispiel in GroWissen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Fehlerumfang.md)
-
-Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
-
-29.12.2026	ORCID-Zuordnung ergänzt; Originalinhalt erhalten	Navi	GroTeck	GroTeckFuerJeden
+31.12.2026	Modulare Navigation; Original erhalten	Navi (KI-Unterstützung)	GroTeck	GroTeckFuerJeden
