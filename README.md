@@ -21,3 +21,12 @@ Mikro-Franchise in Entwicklung: Übertragbarkeit der Arbeitsabläufe des Hausmei
 Die Originaldokumentation bleibt erreichbar. Dieser Zettel ist eine Navigationsansicht, keine neue Fachabnahme, Berechtigungsänderung oder Produktivfreigabe.
 
 31.12.2026	Modulare Navigation; Original erhalten	Navi (KI-Unterstützung)	GroTeck	GroTeckFuerJeden
+
+
+## Herkunft und Beiträge – Nachtrag 01.01.2027
+
+- **Eigener Ursprung:** Dennis Christian Großer entwickelte das Mikro-Franchise-Konzept aus den Arbeitsabläufen, Leistungspaketen und Preisbausteinen seines 2026 gegründeten Hausmeisterservice; [Originalbeschreibung](https://github.com/dcgrosi/GroTeckFuerJeden/blob/f4dc379cb27a5dfd3510379b15bf8d0bd943fbaf/README.md) und [Konzept](KONZEPT.md).
+- **Bezug:** Die vorhandenen [Leistungspakete](https://groteck.de/#objektbetreuung) und [GroWissen-Arbeitsprobe](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Fehlerumfang.md) dienen als eigene betriebliche Grundlage. Franchise als allgemeines Geschäftsmodell wird nicht als eigene Erfindung beansprucht. Es bestehen hier keine bestätigten Franchise-Verträge; Planungsannahmen bleiben als solche bezeichnet.
+- [MIT-Lizenz](LICENSE) des Repositorys; fremde Vorlagen oder Markenrechte werden separat ausgewiesen.
+
+01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer · dokumentarischer Nachtrag mit KI-Unterstützung; vorherige Fassung unverändert erhalten.
